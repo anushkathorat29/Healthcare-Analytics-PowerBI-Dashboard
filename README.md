@@ -48,3 +48,14 @@ This project focuses on analyzing hospital and healthcare management data using 
 
 ## Objective
 To transform healthcare data into meaningful insights and support data-driven decision-making through interactive dashboards.
+
+## Dashboard Preview
+
+### Hospital Summary
+![Hospital Summary](hospital%20summary.png)
+
+### Patient Summary
+![Patient Summary](patient%20summary.png)
+
+### Patient Details
+![Patient Details](patient%20details.png)
